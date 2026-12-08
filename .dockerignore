@@ -1,0 +1,14 @@
+**/__pycache__
+**/.pytest_cache
+**/coverage.xml
+**/.coverage
+**/*.db
+frontend/node_modules
+frontend/dist
+frontend/coverage
+frontend/playwright-report
+frontend/test-results
+.data
+.logs
+datasets
+.git
