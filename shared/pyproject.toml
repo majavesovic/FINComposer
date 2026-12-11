@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fincommon"
+version = "1.0.0"
+description = "Zajednicka biblioteka FINComposer mikroservisa (JWT, dogadjaji, baza)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "sqlalchemy>=2.0.36",
+  "pyjwt>=2.9",
+  "httpx>=0.27",
+  "pika>=1.3.2",
+]
+
+[tool.setuptools]
+packages = ["fincommon"]
