@@ -14,6 +14,7 @@ from fincommon.security import CurrentUser, get_current_user
 from .clients import PlaylistClient, get_catalog, get_playlists
 from .db import Base, SessionLocal, engine, get_db
 from .engine import recommend, user_profile
+from .mood import router as mood_router
 from .profile import handle_event
 
 log = logging.getLogger("recommendation-service")
@@ -35,6 +36,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="FINComposer recommendation-service", version="1.0.0", lifespan=lifespan)
+app.include_router(mood_router)
 
 
 @app.get("/health")
